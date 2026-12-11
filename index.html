@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#153d2e">
+<title>Karácsonyi titkos névhúzás</title>
+<style>
+:root{--forest:#153d2e;--deep:#0b291f;--cream:#fff8e9;--gold:#e7c77e;--red:#a63832;--ink:#24392f}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;padding:28px 16px 48px;background:radial-gradient(ellipse at 50% 12%,#286044 0,var(--forest) 58%,var(--deep) 100%);color:var(--cream);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;justify-content:center}
+main{width:min(100%,560px);text-align:center}.eyebrow{margin:10px 0 22px;color:var(--gold);font-size:.78rem;font-weight:850;letter-spacing:.2em;text-transform:uppercase}.ornament{font-size:2rem;margin:0 0 10px}h1{font: bold clamp(2.8rem,12vw,4.4rem)/.98 Georgia,serif;letter-spacing:-.04em;margin:0 0 20px}.intro{font-size:1.08rem;line-height:1.55;color:#f1eadc;margin:0 auto 32px;max-width:480px}.panel{background:var(--cream);color:var(--ink);border-radius:30px;padding:clamp(23px,6vw,34px);text-align:left;box-shadow:0 18px 48px #061b1470}label{display:block;font-weight:850;font-size:1.08rem;margin-bottom:13px}select{width:100%;height:62px;padding:0 15px;border:2px solid #ded5c2;border-radius:17px;background:#fff;color:#25372f;font-size:1.08rem}button{width:100%;min-height:66px;margin-top:20px;padding:12px 16px;border:0;border-radius:17px;background:var(--red);color:white;font-size:1rem;font-weight:900;letter-spacing:.02em;cursor:pointer;box-shadow:0 6px 0 #762520;-webkit-tap-highlight-color:transparent}button:active{transform:translateY(3px);box-shadow:0 3px 0 #762520}button:disabled{opacity:.68;cursor:default}.result{display:none;margin-top:22px;padding:22px 14px;border-radius:19px;background:#f0e7d4;text-align:center;border:1px solid #e1d0ac}.result.show{display:block;animation:pop .35s ease-out}.result small{display:block;color:#637065;font-weight:750;margin-bottom:7px}.result strong{display:block;color:#17422f;font: bold clamp(2.2rem,10vw,3rem) Georgia,serif}.reveal-button{display:none;background:#1d563d;box-shadow:0 6px 0 #103b29}.reveal-button.show{display:block}.reveal{display:none;margin-top:24px;padding:24px 18px;border:2px solid var(--gold);border-radius:24px;background:#fff8e9;color:var(--ink);text-align:center}.reveal.show{display:block;animation:pop .45s ease-out}.reveal h2{font: bold clamp(2rem,9vw,3rem)/1.05 Georgia,serif;color:#17422f;margin:8px 0 10px}.reveal p{line-height:1.5;margin:8px 0 18px}.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photos img{display:block;width:100%;height:210px;object-fit:cover;border-radius:15px}.photos img:first-child{grid-column:span 2;height:270px}.foot{margin:30px 8px 0;color:#e8e4d8;line-height:1.55}.stars{color:var(--gold);letter-spacing:.6em;margin-top:25px}@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}@media(max-width:390px){.photos img{height:170px}.photos img:first-child{height:220px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">✦ Karácsonyi titkos küldetés ✦</div>
+<div class="ornament" aria-hidden="true">🎄 🎁 ✨</div>
+<h1>Karácsonyi<br>névhúzás</h1>
+<p class="intro">Eljött az idő, hogy kiderüljön, kinek készíted idén a meglepetést. Válaszd ki a neved, és húzz titokban!</p>
+<section class="panel" aria-label="Titkos névhúzás">
+<label for="person">Ki húz most?</label>
+<select id="person"><option value="">Válaszd ki a neved…</option><option>Anya</option><option>Apa</option><option>Pisti</option><option>Barbi</option><option>Zoli</option><option>Ági</option><option>Zsófi</option></select>
+<button id="draw" type="button">🎁 MEGHÚZOM A SORSOM</button>
+<div class="result" id="result" role="status" aria-live="polite"><small>A te titkos húzásod:</small><strong id="recipient"></strong></div>
+<button id="revealBtn" class="reveal-button" type="button">✨ VAN MÉG EGY TITOK…</button>
+</section>
+<section id="reveal" class="reveal" aria-live="polite">
+<div style="font-size:2.1rem">🐾 🎄 🐾</div>
+<h2>VALÓJÁBAN MINDENKI BAMBIT HÚZTA! 😂</h2>
+<p>A karácsonyi ajándékozás igazi főszereplője: Bambi. Boldog karácsonyt!</p>
+<div class="photos">
+<img src="kepek/bambi-1.webp" alt="Bambi a kertben" loading="lazy">
+<img src="kepek/bambi-2.webp" alt="Bambi a fekhelyén" loading="lazy">
+<img src="kepek/bambi-3.webp" alt="Bambi összegömbölyödve" loading="lazy">
+<img src="kepek/bambi-4.webp" alt="Bambi portréja" loading="lazy">
+<img src="kepek/bambi-5.webp" alt="Bambi a szabadban" loading="lazy">
+<img src="kepek/bambi-6.webp" alt="Bambi pihen" loading="lazy">
+</div>
+</section>
+<div class="stars" aria-hidden="true">✦ ❄ ✦ ❄ ✦</div>
+<p class="foot">A húzás eredményét tartsd titokban, hogy megmaradjon a karácsonyi meglepetés!</p>
+</main>
+<script>
+// A látható, megtévesztő névhúzás: mindenki egy másik családtagot kap.
+// A valódi poén csak a külön leleplező gombbal jelenik meg.
+const decoys={"Anya":"Apa","Apa":"Pisti","Pisti":"Barbi","Barbi":"Zoli","Zoli":"Ági","Ági":"Zsófi","Zsófi":"Anya"};
+const person=document.getElementById('person'),draw=document.getElementById('draw'),result=document.getElementById('result'),recipient=document.getElementById('recipient'),revealBtn=document.getElementById('revealBtn'),reveal=document.getElementById('reveal');
+draw.addEventListener('click',()=>{const name=person.value;if(!name){alert('Először válaszd ki a neved!');person.focus();return;}recipient.textContent=decoys[name];result.classList.add('show');revealBtn.classList.add('show');draw.disabled=true;person.disabled=true;draw.textContent='🎄 A HÚZÁS MEGTÖRTÉNT';});
+revealBtn.addEventListener('click',()=>{reveal.classList.add('show');revealBtn.disabled=true;revealBtn.textContent='🐶 A TITOK KIDERÜLT';reveal.scrollIntoView({behavior:'smooth',block:'start'});});
+</script>
+</body></html>
